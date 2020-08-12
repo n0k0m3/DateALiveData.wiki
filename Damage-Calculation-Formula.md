@@ -1,3 +1,4 @@
+```
 function BattleUtils.calcuHurt(srcHero,tarHero,hurtData,hitedBdboxs)
 --     print(DMTypeAddTab)
 -- print(DMTypeSubTab)
@@ -185,3 +186,4 @@ function BattleUtils.calcuHurt(srcHero,tarHero,hurtData,hitedBdboxs)
     hurtInfo.hurtValue = -hurtValue * refrainRate
     return hurtInfo
 end
+```
